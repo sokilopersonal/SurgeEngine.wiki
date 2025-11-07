@@ -9,7 +9,10 @@ We use Zenject in our project, so we need a context to install the player entity
 To do this: 
 1. Drag and drop the _GameplaySceneContext_ prefab in the scene hierarchy. You can find it in the "Source/Prefabs/DI" folder.
 2. Find the "SpawnPoint" object under the context game object and place it anywhere you like.
-3. Choose "StartType", speed and time. Start type changes the player's start animation and camera animation, speed is... speed and time is "out of control" time.
+3. Choose "StartType", speed and time. Start type changes the player's start animation and camera animation, speed is... speed and time is "out of control" time (you can also edit these in the GameplaySceneContext inspector).
 4. PROFIT.
 
 No layers are required for the player to stand on the surface (so just "Default").
+
+There is also an other way to setup a scene: create an empty scene, open "Surge Engine" tab, click "Validate Scene", click "Yes".
+OR you can use a _Scene Template_: File -> New Scene -> Modern Stage -> Create.
