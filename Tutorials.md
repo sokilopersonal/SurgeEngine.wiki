@@ -1,4 +1,4 @@
-# Unleashed objects
+# Objects
 The parameters of SU objects should be similar to the parameters in the game if you have worked with modding.
 
 # Splines
