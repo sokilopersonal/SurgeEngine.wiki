@@ -35,3 +35,5 @@ To do this you need the **IPointMarkerLoader** interface ([See](https://github.c
 ## Example  
 When loading the checkpoint, we need to return the bomb to its original state. Enable it and destroy any explosion particles, if there are any.
 <img width="1004" height="867" alt="rider64_UFXW182Keo" src="https://github.com/user-attachments/assets/6d30144d-cb81-42de-86b7-401590b7ea2e" />
+
+# Adding states to the character
