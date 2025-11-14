@@ -9,3 +9,6 @@ When scripting, you can get the **CharacterBase** reference from any of these co
 # CharacterComponent
 **CharacterComponent** is the base class for character components. All it does is store a character reference to have connection between all other components.  
 <img width="841" height="221" alt="rider64_6XVaj5WSYt" src="https://github.com/user-attachments/assets/4713326e-85eb-4796-b3f7-76fbfc672348" />
+
+# IPointMarkerLoader
+**IPointMarkerLoader** is an interface to load object state when character resets to the checkpoint.
