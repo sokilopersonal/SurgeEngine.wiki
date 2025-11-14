@@ -12,3 +12,6 @@ When scripting, you can get the **CharacterBase** reference from any of these co
 
 # IPointMarkerLoader
 **IPointMarkerLoader** is an interface to load object state when character resets to the checkpoint.
+
+# FCharacterState
+**FCharacterState** is the base class for character states. It has the character reference and references to its components.
