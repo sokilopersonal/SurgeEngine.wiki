@@ -43,4 +43,7 @@ Since **FCharacterState** is inherited from **FState**, you can override these f
 <img width="608" height="317" alt="rider64_kks7BjJuGp" src="https://github.com/user-attachments/assets/b308d350-f69f-48e5-be24-dcf9687b7775" />
 
 ## Actually adding states
-**CharacterBase** has the **AddStates** function that you can override. Get StateMachine and then call the **AddState** function, pass the created instance of the state.
+**CharacterBase** has the **AddStates** function that you can override. Get StateMachine and then call the **AddState** function, pass the created instance of the state.  
+
+_(For example, these are states created for Sonic)_  
+<img width="768" height="528" alt="rider64_X2Rgfkm0qB" src="https://github.com/user-attachments/assets/0c8fd85c-3b4e-47b8-9d02-0e66cb18e4b6" />
