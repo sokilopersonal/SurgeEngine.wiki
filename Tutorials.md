@@ -41,3 +41,6 @@ You need to create a class and inherit it from **FCharacterState** ([See](https:
 
 Since **FCharacterState** is inherited from **FState**, you can override these functions:  
 <img width="608" height="317" alt="rider64_kks7BjJuGp" src="https://github.com/user-attachments/assets/b308d350-f69f-48e5-be24-dcf9687b7775" />
+
+## Actually adding states
+**CharacterBase** has the **AddStates** function that you can override. Get StateMachine and then call the **AddState** function, pass the created instance of the state.
