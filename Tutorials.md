@@ -48,7 +48,27 @@ To do this you need the **IPointMarkerLoader** interface ([See](https://github.c
 ## Example  
 When loading the checkpoint, we need to return the bomb to its original state. Enable it and destroy any explosion particles, if there are any.
 ```cs
-Code
+public class Bomb : StageObject, IPointMarkerLoader
+{
+	private ParticleSystem _currentExplosion;
+	
+	public override void OnEnter(Collider msg, CharacterBase context)
+	{
+		base.OnEnter(msg, context);
+
+		// Some code
+	}
+
+	public void Load()
+	{
+		gameObject.SetActive(true);
+		
+		if (_currentExplosion != null)
+		{
+			Destroy(_currentExplosion.gameObject);
+		}
+	}
+}
 ```
 
 # Adding states
