@@ -2,16 +2,40 @@
 **CharacterBase** is the base class for characters, from which all characters must inherit.  
 
 This class contains all the references to CharacterComponent's.  
-<img width="622" height="519" alt="rider64_Jvb5SbQjjG" src="https://github.com/user-attachments/assets/0377ddf8-d40a-44dd-8145-e786c6d560c8" />  
+```cs
+public CharacterInput Input => input;
+public CharacterSounds Sounds => sounds;
+public CharacterCamera Camera => camera; 
+public CharacterAnimation Animation => animation;
+public CharacterEffects Effects => effects;
+public CharacterModel Model => model;
+public CharacterFlags Flags => flags;
+public CharacterKinematics Kinematics => kinematics;
+public CharacterLife Life => life;
+```
 
 When scripting, you can get the **CharacterBase** reference from any of these components.
 
 # CharacterComponent
 **CharacterComponent** is the base class for character components. All it does is store a character reference to have connection between all other components.  
-<img width="841" height="221" alt="rider64_6XVaj5WSYt" src="https://github.com/user-attachments/assets/4713326e-85eb-4796-b3f7-76fbfc672348" />
+```cs
+public class CharacterComponent : MonoBehaviour
+{
+	public CharacterBase Character { get; private set; }
+
+	public virtual void Set(CharacterBase character) => Character = character;
+}
+```
 
 # IPointMarkerLoader
 **IPointMarkerLoader** is an interface to load object state when character resets to the checkpoint.
+
+```cs
+public interface IPointMarkerLoader
+{
+	void Load();
+}
+```
 
 # FCharacterState
 **FCharacterState** is the base class for character states. It has the character reference and references to its components.
