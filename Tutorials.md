@@ -74,8 +74,3 @@ public class Bomb : StageObject, IPointMarkerLoader
 # Adding states
 You need to create a class and inherit it from **FState** ([See](https://github.com/sokilopersonal/SurgeEngine/wiki/Classes#fcharacterstate)).  
 To add it you need a state machine. FStateMachine is a regular C# class, so it can be created by using _new_ keyword (See CharacterBase class for an example). Call the **AddState** function, pass the created instance of the state.
-
-**CharacterBase** has the **AddStates** function that you can override.
-
-_(For example, these are states created for Sonic)_  
-<img width="768" height="528" alt="rider64_X2Rgfkm0qB" src="https://github.com/user-attachments/assets/0c8fd85c-3b4e-47b8-9d02-0e66cb18e4b6" />
