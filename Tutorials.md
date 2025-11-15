@@ -36,11 +36,8 @@ To do this you need the **IPointMarkerLoader** interface ([See](https://github.c
 When loading the checkpoint, we need to return the bomb to its original state. Enable it and destroy any explosion particles, if there are any.
 <img width="1004" height="867" alt="rider64_UFXW182Keo" src="https://github.com/user-attachments/assets/6d30144d-cb81-42de-86b7-401590b7ea2e" />
 
-# Adding states to the character
-You need to create a class and inherit it from **FCharacterState** ([See](https://github.com/sokilopersonal/SurgeEngine/wiki/Classes#fcharacterstate)).  
-
-Since **FCharacterState** is inherited from **FState**, you can override these functions:  
-<img width="608" height="317" alt="rider64_kks7BjJuGp" src="https://github.com/user-attachments/assets/b308d350-f69f-48e5-be24-dcf9687b7775" />
+# Adding states
+You need to create a class and inherit it from **FState** ([See](https://github.com/sokilopersonal/SurgeEngine/wiki/Classes#fcharacterstate)).  
 
 ## Actually adding states
 **CharacterBase** has the **AddStates** function that you can override. Get StateMachine and then call the **AddState** function, pass the created instance of the state.  
