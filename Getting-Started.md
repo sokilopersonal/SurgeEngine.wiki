@@ -14,8 +14,9 @@ To do this:
 
 No layers are required for the player to stand on the surface (so just "Default").
 
-There is also an other way to setup a scene: create an empty scene, open "Surge Engine" tab, click "Validate Scene", click "Yes".
-OR you can use a _Scene Template_: File -> New Scene -> Modern Stage -> Create.
+There is also an other way to setup a scene: create an empty scene, open "Surge Engine" tab, click "Validate Scene", click "Yes".  
+> [!TIP]
+You can also use a _Scene Template_: File -> New Scene -> Modern Stage -> Create.
 
 # Placing objects
 I created **Asset Manager** that allows you to easily place framework objects. To open it press "Asset Manager" button on the toolbar.  
