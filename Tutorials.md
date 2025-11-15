@@ -27,7 +27,20 @@ To create an object that reacts to the player - create a class and inherit it fr
 To add a reaction to the player, override the OnEnter function. This function provides the collider and the character instance ([See](https://github.com/sokilopersonal/SurgeEngine/wiki/Classes#characterbase-class)).
 
 ### Example  
-<img width="745" height="326" alt="rider64_HpNSPTc3V8" src="https://github.com/user-attachments/assets/1e549c97-eee2-4887-aaf0-b94ebb3ca934" />
+```cs
+public class HyperBomb : StageObject
+{
+	public override void OnEnter(Collider msg, CharacterBase context)
+	{ 
+		base.OnEnter(msg, context);
+
+		if (context.Life.IsDead == false)
+		{
+			// Detonate!!!
+		}
+	}
+}
+```
 
 # Adding reaction to checkpoint load
 To do this you need the **IPointMarkerLoader** interface ([See](https://github.com/sokilopersonal/SurgeEngine/wiki/Classes#ipointmarkerloader)).
