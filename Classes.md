@@ -37,5 +37,18 @@ public interface IPointMarkerLoader
 }
 ```
 
+# FState
+The base implementation of the entity state.
+Has several functions to override.
+```cs
+public abstract class FState
+{
+	public virtual void OnEnter() { }
+	public virtual void OnExit() { }
+	public virtual void OnTick(float dt) { }
+	public virtual void OnFixedTick(float dt) { }
+}
+```
+
 # FCharacterState
-**FCharacterState** is the base class for character states. It has the character reference and references to its components.
+**FCharacterState** is the base class for character states. It has the character reference and references to its components. Inherited from FState.
