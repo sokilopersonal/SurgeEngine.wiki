@@ -18,7 +18,9 @@ Uses 2 splines to calculate vectors by getting the centered information between 
 
 When using a double spline you can choose **Dominant Spline** (Left or Right) in ChangeMode* objects inspector. This option will depend on the order in which you created the left/right spline.  
 If your vectors are screwed (Enable Gizmo), change the dominant spline mode.
-Keep in mind that double spline is **experimental** and can be very buggy and unstable.
+
+> [!IMPORTANT]
+Keep in mind that double spline type is **experimental** and can be very buggy and unstable.
 
 # Scripting new gameplay objects
 To create an object that reacts to the player - create a class and inherit it from **StageObject**.
