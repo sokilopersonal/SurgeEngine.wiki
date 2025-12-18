@@ -78,4 +78,5 @@ You need to create a class and inherit it from **FState** ([See](https://github.
 To add it you need a state machine. FStateMachine is a regular C# class, so it can be created by using _new_ keyword (See CharacterBase class for an example). Call the **AddState** function, pass the created instance of the state.
 
 > [!IMPORTANT]
-> When coding a state that controls the velocity of the owner body, make sure to do all velocity calculation **before** entering other states or make them execute in the correct order. Otherwise, when entering another state you will have unnecessary speed left that you don't want.
+> When coding a state that controls the velocity of the owner body, make sure to do all velocity calculation **before** entering other states or make them execute in the correct order.  
+> Otherwise, when entering another state you will have unnecessary speed left that you don't want.
