@@ -22,6 +22,19 @@ If your vectors are screwed (Enable Gizmo), change the dominant spline mode.
 > [!IMPORTANT]
 Keep in mind that double spline type is **experimental** and can be very buggy and unstable.
 
+## Spline tags
+Unleashed uses tags for splines to determine what a given spline is intended for. 
+### The tags are:
+- @QS - Quickstep  
+- @SV - SideView  
+- @DP - DashPath  
+- @GR - Grind  
+
+The framework however, only uses @QS and @SV tags. It's just a regular tag that you can assign in Unity.
+
+> [!NOTE]
+> When importing splines from HE1 XML using HE1 Tools, the framework will automatically assign the spline tag.
+
 # Scripting new gameplay objects
 To create an object that reacts to the player - create a class and inherit it from **StageObject**.
 
