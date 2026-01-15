@@ -19,11 +19,11 @@ When scripting, you can get the **CharacterBase** reference from any of these co
 # CharacterComponent
 **CharacterComponent** is the base class for character components. All it does is store a character reference to have connection between all other components.  
 ```cs
+using Zenject;
+
 public class CharacterComponent : MonoBehaviour
 {
-	public CharacterBase Character { get; private set; }
-
-	public virtual void Set(CharacterBase character) => Character = character;
+	[Inject] public CharacterBase Character { get; private set; }
 }
 ```
 
