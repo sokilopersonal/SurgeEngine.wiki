@@ -52,3 +52,33 @@ public abstract class FState
 
 # FCharacterState
 **FCharacterState** is the base class for character states. It has the character reference and references to its components. Inherited from FState.
+
+# IWallJumpDetect
+**IWallJumpDetect** defines the state classes that are included when searching for a wall to jump.
+
+In this example, when the current state is FStateWallJump, the WallJumpDetector component will search for a wall to attach to.
+You can also see **WallDetected** parameter inherited from the interface to add your custom logic to the states when a wall has been detected.
+```cs
+public class FStateWallJump : FCharacterState, IWallJumpDetect                                       
+{                                                                                                       
+    public bool WallDetected { get; set; }                                                                                                                                     
+                                                                                                        
+    public FStateWallJump(CharacterBase owner) : base(owner)                                            
+    {                                                                                                   
+    }                                                                                                   
+                                                                                                        
+    public override void OnEnter()                                                                      
+    {                                                                                                   
+        base.OnEnter();                                                                                 
+                                                                                                        
+        ...                              
+    }                                                                                                   
+                                                                                                        
+    public override void OnFixedTick(float dt)                                                          
+    {                                                                                                   
+        base.OnFixedTick(dt);                                                                           
+                                                                                                        
+        ...                                                                                          
+    }                                                                                                   
+}                                                                                                       
+```
