@@ -16,9 +16,6 @@ Uses only 1 spline to calculate vectors.
 ### Double
 Uses 2 splines to calculate vectors by getting the centered information between them.  
 
-When using a double spline you can choose **Dominant Spline** (Left or Right) in ChangeMode* objects inspector. This option will depend on the order in which you created the left/right spline.  
-If your vectors are screwed (Enable Gizmo), change the dominant spline mode.
-
 > [!IMPORTANT]
 Keep in mind that double spline type is **experimental** and can be very buggy and unstable.
 
@@ -30,7 +27,10 @@ Unleashed uses tags for splines to determine what a given spline is intended for
 - @DP - DashPath  
 - @GR - Grind  
 
-The framework however, only uses @QS and @SV tags. It's just a regular tag that you can assign in Unity.
+The framework however, only uses @QS, @SV and @GR tags.
+
+## HESpline
+This is the component which is used to determine the gameplay spline. It will be automatically added on splines import.
 
 > [!NOTE]
 > When importing splines from HE1 XML using HE1 Tools, the framework will automatically assign the spline tag.
