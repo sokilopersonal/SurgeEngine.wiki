@@ -1,6 +1,18 @@
 # Objects
 The parameters of SU objects should be similar to the parameters in the game if you have worked with modding.
 
+# Character Modes
+The framework has three character modes: 2D, Forward, and Dash (the latter two function identically).  
+Each mode automatically searches for splines using a filter (for example, 2D searches only for splines tagged with “SideView”).
+
+> [!IMPORTANT]
+> This searching is experimental and can be buggy.
+
+## Changing modes
+To change the character mode, you should use **ChangeMode*** objects.  
+
+<img width="1646" height="833" alt="image" src="https://github.com/user-attachments/assets/232e7ceb-62db-4c89-9ea6-131756012c6a" />
+
 # Splines
 The framework uses _Unity Splines_. To create a spline follow this: https://docs.unity3d.com/Packages/com.unity.splines@2.8/manual/create-a-spline.html  
 Splines can be used by **ChangeMode*** and **ObjCameraPath(Target)** objects.  
