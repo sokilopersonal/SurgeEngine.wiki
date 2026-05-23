@@ -32,8 +32,16 @@ The framework however, only uses @QS, @SV and @GR tags.
 ## HESpline
 This is the component which is used to determine the gameplay spline. It will be automatically added on splines import.
 
+To make the **ChangeMode*** objects "react" to your splines, you should add this component and assign the spline tag.  
+
+<img width="533" height="235" alt="Unity_wL91JFQz6T" src="https://github.com/user-attachments/assets/46aef79c-d522-4b83-809b-226b27d773ef"/>
+
 > [!NOTE]
-> When importing splines from HE1 XML using HE1 Tools, the framework will automatically assign the spline tag.
+> When importing splines from HE1 XML using HE1 Tools, the framework will automatically assign the spline tag.  
+> The HESpline ID is only required for the importer.
+
+> [!NOTE]
+> If the imported spline is a **Rail**, the importer will automatically add a Rail component and generate collision for it.
 
 # Scripting new gameplay objects
 To create an object that reacts to the player - create a class and inherit it from **StageObject**.
