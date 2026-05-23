@@ -11,9 +11,6 @@ Each mode automatically searches for splines using a filter (for example, 2D sea
 ## Changing modes
 To change the character mode, you should use **ChangeMode*** objects.  
 
-<img width="1646" height="1133" alt="image" src="https://github.com/user-attachments/assets/1aee4d59-d799-4863-a42a-fb1877b07b3d" />
-
-
 # Splines
 The framework uses _Unity Splines_. To create a spline follow this: https://docs.unity3d.com/Packages/com.unity.splines@2.8/manual/create-a-spline.html  
 Splines can be used by **ChangeMode*** and **ObjCameraPath(Target)** objects.  
